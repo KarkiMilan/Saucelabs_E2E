@@ -9,7 +9,7 @@
   "description": "",
   "devDependencies": {
     "@playwright/test": "^1.66.1",
-    "@types/node": "^24.6.2"
+    "@types/node": "^26.6.12"
   },
   "dependencies": {
     "dotenv": "^18.0.10"
